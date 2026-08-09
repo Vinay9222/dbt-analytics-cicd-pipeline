@@ -1,0 +1,7 @@
+{
+  "dbt.dbtPath": "${workspaceFolder}/../.venv/Scripts/dbt.exe",
+  "python.defaultInterpreterPath": "${workspaceFolder}/../.venv/Scripts/python.exe",
+  "files.associations": {
+    "*.sql": "jinja-sql"
+  }
+}
