@@ -1,0 +1,25 @@
+# Environment & Virtualenv
+.venv/
+.env
+.python-version
+
+# dbt Artifacts & Logs
+target/
+dbt_packages/
+dbt_internal_packages/
+logs/
+*.log
+query_log.sql
+.user.yml
+
+# Credentials & Machine Configs
+profiles.yml
+dbt_tutorial/profiles.yml
+
+# Python Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# IDE & OS Junk
+New Bitmap image.bmp
+.DS_Store
