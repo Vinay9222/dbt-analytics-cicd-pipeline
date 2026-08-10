@@ -1,12 +1,19 @@
 sources:
   - name: source
-    database: dbt_toturial  
+    database: '{{target.catalog}}'  
     schema: source  
     tables:
       - name: dim_customer
+        identifier: dim_customer
       - name: dim_date
+        identifier: "{{ 'date' if target.name == 'prod' else 'dim_date' }}"
       - name: dim_product
+        identifier: dim_product
       - name: dim_store
+        identifier: "{{ 'store' if target.name == 'prod' else 'dim_store' }}"
       - name: fact_products
+        identifier: fact_products
       - name: fact_returns
+        identifier: "{{ 'return' if target.name == 'prod' else 'fact_returns' }}"
       - name: fact_sales
+        identifier: "{{ 'sales' if target.name == 'prod' else 'fact_sales' }}"

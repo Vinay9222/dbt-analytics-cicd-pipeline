@@ -1,7 +1,7 @@
 version: 2
 
 models:
-  - name: bronze_products
+  - name: bronze_product
     config:
       materialized: view
   - name: bronze_date

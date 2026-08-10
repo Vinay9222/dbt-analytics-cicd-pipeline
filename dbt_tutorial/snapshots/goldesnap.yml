@@ -1,0 +1,10 @@
+snapshots:
+  - name: gold_item
+    relation: ref('bronze_product')
+    description: "Snapshot of bronze_product model"
+    config:
+      target_database: dbt_toturial
+      target_schema: gold
+      strategy: check
+      unique_key: product_sk
+      check_cols: all
