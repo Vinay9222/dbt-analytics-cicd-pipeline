@@ -1,15 +1,15 @@
-Welcome to your new dbt project!
+# 🚀 dbt Databricks Analytics & CI/CD Project
 
-### Using the starter project
+Refer to the main [README.md](file:///C:/Users/vinay/Desktop/DBT/README.md) in the workspace root directory for complete architecture documentation, setup instructions, execution commands, and multi-environment configurations.
 
-Try running the following commands:
-- dbt run
-- dbt test
+### Quick Start Commands
+```bash
+# Debug Databricks connection
+dbt debug --project-dir dbt_tutorial
 
+# Run full project in Development
+dbt build --project-dir dbt_tutorial --target dev
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+# Run full project in Production
+dbt build --project-dir dbt_tutorial --target prod
+```
