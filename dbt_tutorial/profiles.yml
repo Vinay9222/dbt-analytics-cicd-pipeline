@@ -6,6 +6,6 @@ dbt_tutorial:
       http_path: /sql/1.0/warehouses/24a1a5ed9d612eb3
       schema: default
       threads: 1
-      token: 
+      token: dapi944d33fbc885ff8843f6aaf8ca0a391d
       type: databricks
   target: dev
